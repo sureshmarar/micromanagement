@@ -9,3 +9,4 @@ print(a.islower())
 print(b.islower())
 
 print(c.islower())
+print("Master")
